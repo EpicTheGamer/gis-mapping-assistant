@@ -2,6 +2,10 @@
 
 A small Windows helper I built during a campus GIS internship to reduce repetitive data entry while keeping mapping decisions with the operator.
 
+## Try it on Windows
+
+Open the [Windows build](windows/GIS%20Mapping%20Assistant.exe) with the [fictional workbook](examples/Fictional%20Door%20Inventory.xlsx). See the [quick-start guide](QUICKSTART.md) and [verification notes](VERIFICATION.txt). The portfolio build uses a separate local settings folder; it does not place doors in GIS.
+
 ## The problem
 
 To map one inventory record, I had to find the right spreadsheet row, copy the door ID, locate the opening on the floor plan, and record my progress. The copying and tracking were repetitive; identifying the right opening wasn't. Door IDs could repeat, and a spreadsheet description didn't always match the map.
@@ -16,9 +20,9 @@ I chose to automate the handoff between the inventory and GIS, not the map place
 
 | Inventory record | What the helper does | What I decide |
 | --- | --- | --- |
-| H-101, first floor, south lobby | Copies the ID and keeps the row ready | Confirm the opening, then mark it mapped |
-| H-210 appears on two floors | Shows floor and location with each record | Match the right row to the right opening |
-| H-301 and H-302 both say “west corridor” | Keeps them separate and lets me flag them for review | Leave them unmapped until I can tell which is which |
+| CL-101, first floor, south lobby | Copies the ID and keeps the row ready | Confirm the opening, then mark it mapped |
+| CL-210 appears on two floors | Shows floor and location with each record | Match the right row to the right opening |
+| CL-102 and CL-103 both say “west corridor” | Keeps them separate and lets me flag them for review | Leave them unmapped until I can tell which is which |
 
 ## How I checked it
 

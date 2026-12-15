@@ -1,0 +1,18 @@
+*.xlsx
+*.xlsm
+*.xls
+!examples/Fictional Door Inventory.xlsx
+*.exe
+!windows/GIS Mapping Assistant.exe
+*.dll
+*.pdb
+*.zip
+*.log
+*.json
+*.csv
+*.db
+*.sqlite*
+.env*
+bin/
+obj/
+.vs/
