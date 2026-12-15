@@ -27,7 +27,7 @@ I chose to automate the handoff between the inventory and GIS, not the map place
 ## How I checked it
 
 - Tested repeated IDs on different rows so a status change wouldn't mark the wrong record.
-- Fixed a save issue where the helper could reopen its own workbook but Excel could not. On test copies, I verified six saves reopened in desktop Excel and each changed only the intended status.
+- Fixed a save issue where the helper could reopen its own workbook but Excel could not. In the packaged build’s [verification run](VERIFICATION.txt), desktop Excel reopened all four test saves, and each save changed only the intended status.
 - Kept ambiguous records unmapped for review rather than forcing a match.
 
 ## What this improved
